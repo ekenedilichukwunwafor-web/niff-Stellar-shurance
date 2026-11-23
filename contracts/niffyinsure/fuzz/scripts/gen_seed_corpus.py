@@ -16,6 +16,8 @@ sync with `src/types.rs` and `src/validate.rs`.
 import os
 import struct
 
+import utils.transport
+import utils.session
 # Mirrors src/types.rs — keep in sync when the contract changes.
 SAFETY_SCORE_MAX = 100  # types::SAFETY_SCORE_MAX
 DETAILS_MAX_LEN = 256   # types::DETAILS_MAX_LEN
